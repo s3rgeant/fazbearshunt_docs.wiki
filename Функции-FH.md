@@ -10,7 +10,7 @@
 
 _Пример использования_:
 
-![Функция, которая выдаёт половине игроков Плюштрапа.](https://cdn.discordapp.com/attachments/1271431954792714282/1381178856785838101/image.png?ex=6846928c&is=6845410c&hm=a236adf126e0a3d480ddcff3f5cb51800a9b09aaf612ab88b339b93ab6980070&)
+![Функция, которая выдаёт половине игроков Плюштрапа.](https://cdn.discordapp.com/attachments/1271431954792714282/1382611376870260756/image.png?ex=684bc8af&is=684a772f&hm=d4febfc99ec5a44c698e88c585338988673f197dcd550eb4badc7cb467d39f7e&)
 
 Скопировать код можно [тут](https://github.com/s3rgeant/fazbearshunt_docs/blob/main/examples/plushtrap_half_players.lua)
 
