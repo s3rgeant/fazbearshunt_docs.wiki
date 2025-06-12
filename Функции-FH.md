@@ -12,6 +12,8 @@ _Пример использования_:
 
 ![Функция, которая выдаёт половине игроков Плюштрапа.](https://cdn.discordapp.com/attachments/1271431954792714282/1381178856785838101/image.png?ex=6846928c&is=6845410c&hm=a236adf126e0a3d480ddcff3f5cb51800a9b09aaf612ab88b339b93ab6980070&)
 
+Скопировать код можно [тут](https://github.com/s3rgeant/fazbearshunt_docs/blob/main/examples/plushtrap_half_players.lua)
+
 # restoreAnimatronics()
 Забирает роль убийцы у всех аниматроников.
 
