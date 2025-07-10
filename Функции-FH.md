@@ -56,7 +56,7 @@ _Пример использования_:
 
 Следующие функции должны использоваться в качестве способностей аниматроников, вшиваемых в пилл-паки.
 
-# jumpscareEvent(`ply` = _Player_, `ent` = _Entity_, `target` = _Player_, ?`dist` = _50_)
+# jumpscareEvent(`ply` = _Player_, `ent` = _Entity_, `target` = _Entity_, ?`dist` = _50_)
 `ply` - Игрок-аниматроник
 
 `ent` - Модель аниматроника, которую можно получить с помощью pk_pills.getMappedEnt(ply)
