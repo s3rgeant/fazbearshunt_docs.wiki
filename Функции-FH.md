@@ -1,6 +1,6 @@
 Следующие функции используются режимом по умолчанию:
 
-# giveKiller( `ply` = _Player_, `killer` = _string_, `?force` = _false_ )
+## giveKiller( `ply` = _Player_, `killer` = _string_, `?force` = _false_ )
 
 `ply` - Игрок, которому выдаётся убийца
 
@@ -8,37 +8,33 @@
 
 `force` _(Не обязательно)_ - Если **true**, то выдаёт убийцу, не смотря на уже существующих таких же убийц.
 
-_Пример использования_:
+[Пример использования](https://github.com/s3rgeant/fazbearshunt_docs/blob/main/examples/plushtrap_half_players.lua)
 
-![Функция, которая выдаёт половине игроков Плюштрапа.](https://cdn.discordapp.com/attachments/1271431954792714282/1382611376870260756/image.png?ex=684bc8af&is=684a772f&hm=d4febfc99ec5a44c698e88c585338988673f197dcd550eb4badc7cb467d39f7e&)
-
-Скопировать код можно [тут](https://github.com/s3rgeant/fazbearshunt_docs/blob/main/examples/plushtrap_half_players.lua)
-
-# restoreAnimatronics()
+## restoreAnimatronics()
 Забирает роль убийцы у всех аниматроников.
 
-# doGiftSpawning()
+## doGiftSpawning()
 Включает появление подарков.
 
-# disableGiftSpawning()
+## disableGiftSpawning()
 Выключает появление подарков.
 
-# fh.GetRoundCount()
+## fh.GetRoundCount()
 Возвращает номер раунда в виде целого числа.
 
-# fh.GetEarnedKillers( `players` = _table_ )
+## fh.GetEarnedKillers( `players` = _table_ )
 `players` - Таблица игроков, среди которых выбирается самый подходящий на роль аниматроника.
 
 Возвращает таблицу игроков, "заслуживших" роль аниматроника.
 
-# fh.SetRoundType( `number` = _int_ )
+## fh.SetRoundType( `number` = _int_ )
 `number` - Номер типа раунда. Режим использует по умолчанию `0 (Обычный раунд)` и `1 (Раунд со Спрингтрапом)`
 
 Используйте особое уникальное и неожиданное число для своих кастомных раундов, чтобы потом делать проверки на тип раунда.
 
 Плохим примером будет использование чисел от 2 до 100, так как какой-нибудь другой создатель своего раунда для FH может по не знанию использовать ту же самую цифру типа раунда, и ваши особые проверки будут срабатывать друг у друга.
 
-# fh.GetRoundType()
+## fh.GetRoundType()
 Возвращает номер типа раунда в виде целого числа.
 
 Возможные выводимые значения:
@@ -46,7 +42,7 @@ _Пример использования_:
 `0` - Обычный тип раунда
 `1` - Раунд со Спрингтрапом
 
-# fh.GetActiveUsedKiller( `killer` = _string_ )
+## fh.GetActiveUsedKiller( `killer` = _string_ )
 `killer` - Техническое имя аниматроника, например `pill_wbonnie2`
 
 Возвращает истину или ложь, если такой аниматроник присутствует на карте.
@@ -56,7 +52,7 @@ _Пример использования_:
 
 Следующие функции должны использоваться в качестве способностей аниматроников, вшиваемых в пилл-паки.
 
-# jumpscareEvent(`ply` = _Player_, `ent` = _Entity_, `target` = _Entity_, ?`dist` = _50_)
+## jumpscareEvent(`ply` = _Player_, `ent` = _Entity_, `target` = _Entity_, ?`dist` = _50_)
 `ply` - Игрок-аниматроник
 
 `ent` - Модель аниматроника, которую можно получить с помощью pk_pills.getMappedEnt(ply)
@@ -74,19 +70,19 @@ _Пример использования_:
 
 Используется всеми аниматрониками режима (кроме Плюштрапа) на бинд `+reload`, просвечивает игроков в радиусе, установленным `halo_radius`
 
-# takePlayer(`ply` = _Player_, `ent` = _Entity_)
+## takePlayer(`ply` = _Player_, `ent` = _Entity_)
 `ply` - Игрок-аниматроник
 
 `ent` - Модель аниматроника, которую можно получить с помощью pk_pills.getMappedEnt(ply)
 
 Эта функция используется Эндоскелетом, чтобы хватать игроков. Автоматически ищет вокруг аниматроника любого игрока, затем хватает его.
 
-# endoRelease(`ply` = _Player_)
+## endoRelease(`ply` = _Player_)
 ply - Игрок-аниматроник
 
 Заставляет аниматроника насильно отпустить игрока, которого он ранее схватил.
 
-# FindNearestPlayer(`origin` = _Vector_, `radius` = _number_, `ignorePlayer` = _Player_, `fov` = _number_)
+## FindNearestPlayer(`origin` = _Vector_, `radius` = _number_, `ignorePlayer` = _Player_, `fov` = _number_)
 `origin` - Точка, с которой поблизости будут искаться игроки.
 
 `radius` - Радиус, в котором будут искаться игроки поблизости.
@@ -97,7 +93,7 @@ ply - Игрок-аниматроник
 
 Самая подходящая функция, чтобы найти таргета для атаки аниматроника, использующую скример.
 
-# fh_get_nearest_players(`origin` = _Vector_, `radius` = _number_, `ignorePlayer` = _Player_)
+## fh_get_nearest_players(`origin` = _Vector_, `radius` = _number_, `ignorePlayer` = _Player_)
 `origin` - Точка, с которой поблизости будут искаться игроки.
 
 `radius` - Радиус, в котором будут искаться игроки поблизости.
@@ -106,7 +102,7 @@ ply - Игрок-аниматроник
 
 По сравнению с предыдущей функцией, эта выводит таблицу игроков от точки опоры в определённом радиусе. Используется Клоуном при ударе молотом.
 
-# fh_get_nearest_props(`origin` = _Vector_, `radius` = _number_)
+## fh_get_nearest_props(`origin` = _Vector_, `radius` = _number_)
 `origin` - Точка, с которой поблизости будут искаться пропы.
 
 `radius` - Радиус, в котором будут искаться пропы поблизости.
@@ -116,34 +112,34 @@ ply - Игрок-аниматроник
 
 Следующие функции должны использоваться для изменения играбельности и вторичности аниматроников, а также получение аниматроников по разным критериям.
 
-# getAllSolos()
+## killers.getAllSolos()
 Выдаёт список аниматроников, у которых не установлена вторичность. Не рекомендуется использовать, так как не проверяет аниматроников на играбельность.
 
-# getAllPreferables(`secondaries` = _bool_)
+## killers.getAllPreferables(`secondaries` = _bool_)
 `secondaries` - Включить в выводимый список вторичных аниматроников?
 
 Выдаёт список аниматроников, у которых установлена играбельность.
 
-# getAllNonPreferables()
+## killers.getAllNonPreferables()
 
 Выдаёт список аниматроников, у которых не установлена играбельность.
 
-# getAllSecondaries()
+## killers.getAllSecondaries()
 
 Выдаёт список аниматроников, у которых установлена вторичность.
 
-# getAllKillers()
+## killers.getAll()
 
 Выдаёт список всех аниматроников.
 
-# pill_makePreferable(`anim` = _string_, ?`bool` = _false_)
+## pill_makePreferable(`anim` = _string_, ?`bool` = _false_)
 `anim` - Техническое имя аниматроника (например, `pill_wfreddy2`)
 
 `bool` - Сделать играбельным?
 
 Добавляет, или убирает аниматроника из списка играбельных.
 
-# pill_makeSecondary(`anim` = _string_, ?`bool` = _true_)
+## pill_makeSecondary(`anim` = _string_, ?`bool` = _true_)
 `anim` - Техническое имя аниматроника (например, `pill_wfreddy2`)
 
 `bool` - Сделать играбельным?
