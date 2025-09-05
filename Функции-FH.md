@@ -10,6 +10,10 @@
 
 [Пример использования](https://github.com/s3rgeant/fazbearshunt_docs/blob/main/examples/plushtrap_half_players.lua)
 
+## TaseAnimatronic(`ply` = _Player_)
+
+Если игрок является аниматроником, то его бьёт током также, как это делает Шокер.
+
 ## restoreAnimatronics()
 Забирает роль убийцы у всех аниматроников.
 
