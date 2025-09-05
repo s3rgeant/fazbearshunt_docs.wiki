@@ -2,6 +2,10 @@
 
 Вызывается перед скримером игрока. Вернув здесь false, можно запретить игроку `ply` скримерить игрока `target`.
 
+## hook.Run("FH_HandleTaserHit", `ply` = _Player_)
+
+Вызывается перед ударом Шокера по игроку. Вернув здесь false, действие Шокера отменится для `ply`
+
 ## hook.Run(`"FH_AnimatronicJumpscare"`, `ply` = _Player_, `ent` = _Entity_, `target` = _Player_, `data` = _table_)
 
 `data` имеет такую структуру:
