@@ -9,9 +9,9 @@
 
 ## hook.Run(`"FH_BlindRageSuccess"`, `ply` = _Player_, `ent` = _Entity_, `victim` = _Player_)
 
-# Бонни
 Вызывается после успешного получения цели для Слепой Ярости Фредди
 
+# Бонни
 ## hook.Run(`"FH_YoursMineStart"`, `ply` = _Player_, `ent` = _Entity_, `target` = _Player_)
 
 Вызывается после начала способности Бонни "Чужим Взглядом"
