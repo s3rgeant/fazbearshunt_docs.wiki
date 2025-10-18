@@ -11,6 +11,9 @@
 ### [PLAYER](https://wiki.facepunch.com/gmod/Player):ReturnToSpawn()
 - В отличии от [ENTITY:Spawn()](https://wiki.facepunch.com/gmod/Entity:Spawn), просто меняет позицию игрока на спавн, без изменений самого игрока.
 
+### [PLAYER](https://wiki.facepunch.com/gmod/Player):SuppressRagdollSpawn(`bool`)
+- Позволяет отменить спавн посмертного регдолла игроку. После попытки спавна регдолла, автоматически возвращается к значению `false`.
+
 ## ЗАСТРЕВАНИЯ
 ### [PLAYER](https://wiki.facepunch.com/gmod/Player):IsStuck()
 - Проверяет, застрял ли игрок. В отличии от [ENTITY:IsInWorld()](https://wiki.facepunch.com/gmod/Entity:IsInWorld), проверяет хитбокс игрока.
