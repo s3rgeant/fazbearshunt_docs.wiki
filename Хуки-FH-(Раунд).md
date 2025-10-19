@@ -1,4 +1,4 @@
-## hook.Run(`"fh_prestartgame"`)
+### hook.Run(`"fh_prestartgame"`)
 
 Вызывается перед выбором типа раунда. 
 
@@ -6,16 +6,16 @@
 
 Также посмотрите пример использования, где берётся код выдающий рандомному игроку Спрингтрапа, но вместо этого мы выдаём игроку Золотого Фредди [здесь.](https://github.com/s3rgeant/fazbearshunt_docs/blob/main/examples/gfreddy_custom_round.lua)
 
-## hook.Run(`"fh_startgame"`, `roundType` = _int_)
+### hook.Run(`"fh_startgame"`, `roundType` = _int_)
 
 Вызывается после выбора типа раунда, и выполнения изначальных функций раунда, такие как раздача ролей аниматроников, заморозка аниматроников и выдача шокера.
 
 Верните в этом хуке false, чтобы отменить включение таймера, музыки и т.д.
 
-## hook.Run(`"fh_poststartgame"`, `roundType` = _int_, animatronics = _table[Players]_)
+### hook.Run(`"fh_poststartgame"`, `roundType` = _int_, animatronics = _table[Players]_)
 
 Вызывается после разморозки аниматроников.
 
-## hook.Run(`"fh_postendgame"`, `killerVictory` = _bool_, animatronics = _table[Players]_)
+### hook.Run(`"fh_postendgame"`, `killerVictory` = _bool_, animatronics = _table[Players]_)
 
 Вызывается после конца раунда, перед 10 секундным таймером отправки людей в лобби.
