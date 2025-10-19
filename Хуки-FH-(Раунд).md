@@ -12,10 +12,10 @@
 
 Верните в этом хуке false, чтобы отменить включение таймера, музыки и т.д.
 
-### hook.Run(`"fh_poststartgame"`, `roundType` = _int_, animatronics = _table[Players]_)
+### hook.Run(`"fh_poststartgame"`, `roundType` = _int_, `animatronics` = _table[Players]_)
 
 Вызывается после разморозки аниматроников.
 
-### hook.Run(`"fh_postendgame"`, `killerVictory` = _bool_, animatronics = _table[Players]_)
+### hook.Run(`"fh_postendgame"`, `killerVictory` = _bool_, `animatronics` = _table[Players]_)
 
 Вызывается после конца раунда, перед 10 секундным таймером отправки людей в лобби.
