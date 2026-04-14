@@ -18,7 +18,7 @@
 ### [PLAYER](https://wiki.facepunch.com/gmod/Player):IsStuck()
 - Проверяет, застрял ли игрок. В отличии от [ENTITY:IsInWorld()](https://wiki.facepunch.com/gmod/Entity:IsInWorld), проверяет хитбокс игрока.
 ### [PLAYER](https://wiki.facepunch.com/gmod/Player):Unstuck()
-- Пробует телепортировать игрока в место, где он не будет находиться внутри пропа или другого игрока. Используйте вместе с [PLAYER:IsStuck()](https://github.com/s3rgeant/fazbearshunt_docs/wiki/PLAYERMETA/_edit#playerisstuck)
+- Пробует телепортировать игрока в место, где он не будет находиться внутри пропа или другого игрока. Используйте вместе с [PLAYER:IsStuck()](https://github.com/s3rgeant/fazbearshunt_docs/wiki/PLAYERMETA#playerisstuck)
 
 ## ТОЛКАНИЯ
 ### [PLAYER](https://wiki.facepunch.com/gmod/Player):SetPushImmune(`bool`)
